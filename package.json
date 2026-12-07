@@ -1,0 +1,21 @@
+{
+  "name": "smartshake-website",
+  "version": "1.0.0",
+  "description": "Smartshake Vending - India's First Smart Protein Shake Vending Machine for Gyms",
+  "private": true,
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "vending-machine",
+    "protein-shake",
+    "gym"
+  ],
+  "author": "Smartshake Vending LLP",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
